@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://lu1drw4yt0jg"]
+
+[ext_resource type="Script" uid="uid://bf5xwm82j517h" path="res://Scenes/CardUI.gd" id="1_lgc0u"]
+
+[node name="CardUI" type="PanelContainer" unique_id=966118974]
+offset_right = 241.0
+offset_bottom = 331.0
+script = ExtResource("1_lgc0u")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1692716750]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1091916683]
+layout_mode = 2
+
+[node name="TopRow" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=516220002]
+layout_mode = 2
+
+[node name="Name" type="Label" parent="MarginContainer/VBoxContainer/TopRow" unique_id=670375235]
+layout_mode = 2
+
+[node name="ManaCost" type="Label" parent="MarginContainer/VBoxContainer/TopRow" unique_id=200369420]
+layout_mode = 2
+
+[node name="CardArt" type="TextureRect" parent="MarginContainer/VBoxContainer" unique_id=1531139088]
+layout_mode = 2
+
+[node name="Description" type="RichTextLabel" parent="MarginContainer/VBoxContainer" unique_id=1929642117]
+layout_mode = 2

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cd0hvkhvaaaj4"]
+
+[ext_resource type="Script" uid="uid://cdqsbd6om8rsa" path="res://Scripts/PlayerMovement.gd" id="1_rpqav"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3wx36"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_va0ir"]
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=235492718]
+collision_layer = 2
+collision_mask = 3
+script = ExtResource("1_rpqav")
+speed = 10
+stop_distance = 0.5
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=559270363]
+shape = SubResource("CapsuleShape3D_3wx36")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CollisionShape3D" unique_id=1033727547]
+mesh = SubResource("CapsuleMesh_va0ir")

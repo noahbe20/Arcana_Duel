@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://ce3p3s82uvfso"]
+
+[ext_resource type="PackedScene" uid="uid://cd0hvkhvaaaj4" path="res://Scenes/Player.tscn" id="2_ra5jo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_va0ir"]
+size = Vector3(41, 1, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3wx36"]
+size = Vector3(41, 1, 1)
+
+[sub_resource type="GDScript" id="GDScript_lq7nq"]
+script/source = "extends StaticBody3D
+
+func _input_event(camera: Camera3D, event: InputEvent, event_position: Vector3, normal: Vector3, shape_idx: int) -> Vector3:
+	if event is InputEventMouseButton and event.is_pressed():
+		return event_position
+	else:
+		return Vector3.ZERO
+"
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_jdqfs"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_lq7nq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_3wx36"]
+size = Vector3(0.5, 10, 40)
+
+[node name="Arena" type="Node3D" unique_id=644131276]
+
+[node name="Bande" type="Node" parent="." unique_id=1594758003]
+
+[node name="North" type="StaticBody3D" parent="Bande" unique_id=722405278]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bande/North" unique_id=1265554098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -20.5)
+shape = SubResource("BoxShape3D_va0ir")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Bande/North/CollisionShape3D" unique_id=1538736093]
+mesh = SubResource("BoxMesh_3wx36")
+
+[node name="South" type="StaticBody3D" parent="Bande" unique_id=1466475275]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bande/South" unique_id=560503685]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 20.5)
+shape = SubResource("BoxShape3D_va0ir")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Bande/South/CollisionShape3D" unique_id=483507499]
+mesh = SubResource("BoxMesh_3wx36")
+
+[node name="West" type="StaticBody3D" parent="Bande" unique_id=496343395]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bande/West" unique_id=1719324473]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -20.5, 0.5, 0)
+shape = SubResource("BoxShape3D_va0ir")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Bande/West/CollisionShape3D" unique_id=737557274]
+mesh = SubResource("BoxMesh_3wx36")
+
+[node name="East" type="StaticBody3D" parent="Bande" unique_id=1925949485]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bande/East" unique_id=976867978]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 20.5, 0.5, 0)
+shape = SubResource("BoxShape3D_va0ir")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Bande/East/CollisionShape3D" unique_id=1202078118]
+mesh = SubResource("BoxMesh_3wx36")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1151373140]
+transform = Transform3D(1, 0, 0, 0, 0.23174794, 0.9727759, 0, -0.9727759, 0.23174794, 0, 20, 9)
+fov = 89.3
+
+[node name="Ground" type="Node" parent="." unique_id=1113322676]
+
+[node name="Ground" type="StaticBody3D" parent="Ground" unique_id=857355548]
+script = SubResource("GDScript_lq7nq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground/Ground" unique_id=421530203]
+transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 0, 0, 0)
+shape = SubResource("WorldBoundaryShape3D_jdqfs")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ground/Ground/CollisionShape3D" unique_id=1388608950]
+mesh = SubResource("PlaneMesh_lq7nq")
+
+[node name="invisibleWall" type="StaticBody3D" parent="." unique_id=1685018760]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="invisibleWall" unique_id=458584598]
+shape = SubResource("BoxShape3D_3wx36")
+
+[node name="Player" parent="." unique_id=1814930945 node_paths=PackedStringArray("camera") instance=ExtResource("2_ra5jo")]
+camera = NodePath("../Camera3D")

@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cflsbvvrg34nd"]
+
+[ext_resource type="Texture2D" uid="uid://bbvf85qpbbp42" path="res://Assets/Card_0.png" id="1_k6m6n"]
+
+[node name="Card" type="Node2D" unique_id=44414866]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=25212580]
+
+[node name="BaseCard" type="Sprite2D" parent="." unique_id=748704673]
+texture = ExtResource("1_k6m6n")

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://btqbojup8krbx"]
+
+[ext_resource type="Script" uid="uid://bgkuntwfvspx0" path="res://Scenes/pile_manager.gd" id="1_70kvr"]
+
+[node name="PileManager" type="Node" unique_id=1814465143]
+script = ExtResource("1_70kvr")
