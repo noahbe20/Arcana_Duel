@@ -8,6 +8,8 @@ var draw_pile: Array[CardData] = []
 var discard_pile: Array[CardData] = []
 
 func setup_deck(deck: Array[CardData]) -> void:
+	if (draw_pile == []):
+		print("Empty Draw Pile")
 	draw_pile = deck.duplicate()
 	discard_pile.clear()
 	shuffle_draw_pile()

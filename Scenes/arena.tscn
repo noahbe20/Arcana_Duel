@@ -24,6 +24,7 @@ size = Vector3(0.5, 10, 40)
 [node name="Bande" type="Node" parent="." unique_id=1594758003]
 
 [node name="North" type="StaticBody3D" parent="Bande" unique_id=722405278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bande/North" unique_id=1265554098]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -20.5)
@@ -33,6 +34,7 @@ shape = SubResource("BoxShape3D_va0ir")
 mesh = SubResource("BoxMesh_3wx36")
 
 [node name="South" type="StaticBody3D" parent="Bande" unique_id=1466475275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bande/South" unique_id=560503685]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 20.5)
@@ -72,11 +74,11 @@ shape = SubResource("WorldBoundaryShape3D_jdqfs")
 mesh = SubResource("PlaneMesh_lq7nq")
 
 [node name="CameraHolder" type="Node3D" parent="." unique_id=1206907220]
-transform = Transform3D(1, 0, 0, 0, 0.23853344, 0.9711343, 0, -0.9711343, 0.23853344, 0, 18, 9)
+transform = Transform3D(1, 0, 0, 0, 0.49254784, 0.8702855, 0, -0.8702855, 0.49254784, 0, 27.80459, 19.058275)
 
 [node name="Camera3D" type="Camera3D" parent="CameraHolder" unique_id=1151373140]
 current = true
-fov = 89.3
+fov = 43.9
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1956833237]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 25, 0)
@@ -90,13 +92,13 @@ camera = NodePath("../../CameraHolder/Camera3D")
 [node name="InvisibleWalls" type="Node3D" parent="." unique_id=590697369]
 
 [node name="invisibleWall" type="StaticBody3D" parent="InvisibleWalls" unique_id=1685018760]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="InvisibleWalls/invisibleWall" unique_id=458584598]
 shape = SubResource("BoxShape3D_3wx36")
 
 [node name="invisibleWall2" type="StaticBody3D" parent="InvisibleWalls" unique_id=1157155778]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 0)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="InvisibleWalls/invisibleWall2" unique_id=152178324]
 shape = SubResource("BoxShape3D_3wx36")
