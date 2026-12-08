@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://wmdd83dmqhbh"]
 
-[ext_resource type="Script" uid="uid://dc3161wbinioa" path="res://Scenes/battle_manager.gd" id="1_h1ip2"]
+[ext_resource type="Script" uid="uid://dc3161wbinioa" path="res://Scripts/battle_manager.gd" id="1_h1ip2"]
 
 [node name="BattleManager" type="Node" unique_id=895683123]
 script = ExtResource("1_h1ip2")

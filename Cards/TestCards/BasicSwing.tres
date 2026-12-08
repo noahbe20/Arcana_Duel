@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="CardData" format=3 uid="uid://cnf2r4ub51p8"]
+
+[ext_resource type="Script" uid="uid://uyuxooa756v5" path="res://Cards/card_effect.gd" id="1_83akk"]
+[ext_resource type="Script" uid="uid://blps220iqpjxa" path="res://Cards/Cardeffects/Damage.gd" id="2_4uso4"]
+[ext_resource type="Script" uid="uid://wagbo7ai08ce" path="res://Cards/CardData.gd" id="3_1fiog"]
+
+[sub_resource type="Resource" id="Resource_lvdoj"]
+script = ExtResource("2_4uso4")
+metadata/_custom_type_script = "uid://blps220iqpjxa"
+
+[resource]
+resource_name = "BasicSwing"
+script = ExtResource("3_1fiog")
+card_name = "Swordswing"
+description = "Basic Attack"
+effects = Array[ExtResource("1_83akk")]([SubResource("Resource_lvdoj")])
+cooldown = 3.0
+metadata/_custom_type_script = "uid://wagbo7ai08ce"

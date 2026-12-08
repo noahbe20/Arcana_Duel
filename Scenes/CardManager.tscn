@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bi3ndn8ngujcu"]
+
+[ext_resource type="Script" uid="uid://cqt1x2wib6h1c" path="res://Scenes/card_manager.gd" id="1_lvdoj"]
+
+[node name="CardManager" type="Node" unique_id=1976011221]
+script = ExtResource("1_lvdoj")
+
+[node name="Timers" type="Node" parent="." unique_id=1376566883]
+
+[node name="Card1" type="Timer" parent="Timers" unique_id=690286680]
+
+[node name="Card2" type="Timer" parent="Timers" unique_id=1620762499]
+
+[node name="Card3" type="Timer" parent="Timers" unique_id=1460210156]
+
+[node name="Card4" type="Timer" parent="Timers" unique_id=541909702]
+
+[node name="Card5" type="Timer" parent="Timers" unique_id=1333620534]
+
+[node name="Card6" type="Timer" parent="Timers" unique_id=1274319356]
+
+[node name="Card7" type="Timer" parent="Timers" unique_id=490409111]
+
+[node name="Card8" type="Timer" parent="Timers" unique_id=19462082]

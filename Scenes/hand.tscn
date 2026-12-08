@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bkeboio733o2y"]
 
-[ext_resource type="Script" uid="uid://bfcl1a1cap8yf" path="res://Scenes/hand.gd" id="1_f6hnx"]
+[ext_resource type="Script" uid="uid://bfcl1a1cap8yf" path="res://Scripts/hand.gd" id="1_f6hnx"]
 
 [node name="Hand" type="HBoxContainer" unique_id=1583138322]
 offset_right = 382.0

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://lu1drw4yt0jg"]
 
-[ext_resource type="Script" uid="uid://bf5xwm82j517h" path="res://Scenes/CardUI.gd" id="1_lgc0u"]
+[ext_resource type="Script" uid="uid://bf5xwm82j517h" path="res://Scripts/CardUI.gd" id="1_lgc0u"]
 
 [node name="CardUI" type="PanelContainer" unique_id=966118974]
 offset_right = 241.0
